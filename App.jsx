@@ -1,31 +1,25 @@
-import React,{useState} from 'react'
+import React,{useState} from 'react';
 
 const App = () => {
-  const [num,setNum]=useState(10)
-  const [inc,setinc]=useState("increasing")
-  const [dec,setdec]=useState("decreasing")
-  function changeNum(){
-    setNum(20)
-  }
-    function increase(){
-      setNum(num+1)
-    }
-    function decrease(){
-      setNum(num-1)
-    }
 
-  
+  const [count, setCount] = useState(10);
+  function increment(){
+    setCount(count+1)
+  }
+  function decrement(){
+    setCount(count-1)
+  }
+  function reset(){
+    setCount(0)
+  }
   return (
-    <div>
-      <h1>value of num is {num}</h1>
-      <button onClick={changeNum}>click me</button>
-      <button onClick={increase}>increasing</button>
-      <button onClick={decrease}>decreasing</button>
-      </div>
-     
-  
+    <div className="h1">COUNTER APP
+      <h1>{count}</h1>
+      <button onClick={increment}className="btn1">increment</button>
+      <button onClick={decrement}className="btn2">decrement</button>
+      <button onClick={reset} className="btn3">Reset</button>
+    </div>
   )
 }
-
 
 export default App
