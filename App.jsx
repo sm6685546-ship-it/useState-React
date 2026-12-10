@@ -1,17 +1,17 @@
 import React,{useState} from 'react';
+
 const App = () => {
-  const [isLoggedIn,setLoggedIn]=useState(true)
-   function login(){
-    setLoggedIn(true)
-   }
-   function logout(){
-    setLoggedIn(false)
-   }
+  const[num,setNum]=useState({username:'saima',age:20})
+  const btnClicked=()=>{
+    const newNum={...num};
+    newNum.username='parveen'
+    newNum.age=19
+    setNum(newNum)
+  }
   return (
-    <div>
-      <h1>{isLoggedIn ? " u r welcome":"please login"}</h1>
-      <button className="btn1" onClick={login}>login</button>
-      <button className="btn2" onClick={logout}>logout</button>
+    <div> 
+      <h1>{num.username} and his age is{num.age}</h1>
+      <button onClick={btnClicked}>click me</button>
     </div>
   )
 }
