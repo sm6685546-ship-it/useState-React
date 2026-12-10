@@ -1,17 +1,19 @@
-import React,{useState} from 'react';
+import React from 'react'
 
 const App = () => {
-  const[num,setNum]=useState({username:'saima',age:20})
-  const btnClicked=()=>{
-    const newNum={...num};
-    newNum.username='parveen'
-    newNum.age=19
-    setNum(newNum)
-  }
+const user={
+  username:'sarthak',
+  age:18,
+  class:'btech'
+}
+localStorage.set
+Item('user',JSON.stringify(user))
+
+
+
   return (
-    <div> 
-      <h1>{num.username} and his age is{num.age}</h1>
-      <button onClick={btnClicked}>click me</button>
+    <div>App
+      
     </div>
   )
 }
